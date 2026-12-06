@@ -50,7 +50,7 @@ func NewInterceptor(configDirectory string, clientCACertPool *x509.CertPool, caK
 		return nil, err
 	}
 
-	domainPrivateKey, err := ecdsa.GenerateKey(elliptic.P256(), rand.Reader)
+	domainPrivateKey, err := ecdsa.GenerateKey(elliptic.P384(), rand.Reader)
 	if err != nil {
 		return nil, err
 	}
